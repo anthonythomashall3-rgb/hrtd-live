@@ -3,14 +3,21 @@
   [
    "base-20261129T100903Z.tar.zst.part00",
    "29ca4566a7ab4f7e8607913b421a9bb569bfaaba39046f0d6269be32fed4efea"
+  ],
+  [
+   "delta-20261129T105543Z.tar.zst",
+   "d138bd4c12f9cb2cb7cec0510a3660696ab9e81ed24c785a280801ce71825aef"
   ]
  ],
  "order": [
   [
    "base-20261129T100903Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261129T105543Z.tar.zst"
   ]
  ],
- "updated": "20261129T100903Z",
+ "updated": "20261129T105543Z",
  "base": "20261129T100903Z",
  "previous": [
   [
