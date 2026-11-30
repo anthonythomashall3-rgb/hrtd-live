@@ -3,14 +3,21 @@
   [
    "base-20261130T125448Z.tar.zst.part00",
    "5c0da60628f8b07e92ca354a35218b211fd759b297a6dfc8b1c1f1e72fc1b3cc"
+  ],
+  [
+   "delta-20261130T131201Z.tar.zst",
+   "b2d55035ddc74b61749d2a52cb6305c426c0e2b3a693d46f681da8a4c46926ad"
   ]
  ],
  "order": [
   [
    "base-20261130T125448Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261130T131201Z.tar.zst"
   ]
  ],
- "updated": "20261130T125448Z",
+ "updated": "20261130T131201Z",
  "base": "20261130T125448Z",
  "previous": [
   [
