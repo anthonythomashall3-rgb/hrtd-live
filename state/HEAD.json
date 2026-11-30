@@ -15,6 +15,10 @@
   [
    "delta-20261130T180640Z.tar.zst",
    "e9a2c3837e452f1ecd712926ccddc31a6e7055d6bf47e12c4e346ecac399d657"
+  ],
+  [
+   "delta-20261130T180855Z.tar.zst",
+   "63a91ee1105d557b8e012637eb1ac9c3104547d775bcfea42301a1791d15ac36"
   ]
  ],
  "order": [
@@ -29,9 +33,12 @@
   ],
   [
    "delta-20261130T180640Z.tar.zst"
+  ],
+  [
+   "delta-20261130T180855Z.tar.zst"
   ]
  ],
- "updated": "20261130T180640Z",
+ "updated": "20261130T180855Z",
  "base": "20261130T154410Z",
  "previous": [
   [
