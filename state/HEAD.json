@@ -3,14 +3,21 @@
   [
    "base-20261202T050734Z.tar.zst.part00",
    "eb7f9beb38ccc6c315d0ec81035d0983bb777a13af68d25caf9785418293c855"
+  ],
+  [
+   "delta-20261202T051525Z.tar.zst",
+   "41e45a0895048ac21ff0f531a3df93aba9c21aa61388687670f6c540d78b9d6a"
   ]
  ],
  "order": [
   [
    "base-20261202T050734Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261202T051525Z.tar.zst"
   ]
  ],
- "updated": "20261202T050734Z",
+ "updated": "20261202T051525Z",
  "base": "20261202T050734Z",
  "previous": [
   [
