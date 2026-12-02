@@ -19,6 +19,10 @@
   [
    "delta-20261202T151655Z.tar.zst",
    "826732f3fc5f76aed3294deaf91e0a9c836e5f861132a1ed1197dc952f7d6a8b"
+  ],
+  [
+   "delta-20261202T152448Z.tar.zst",
+   "c722bbce9d0a5826c6248c28666adf3f6cc98c692d10fe5b2acd95084f4ef3cc"
   ]
  ],
  "order": [
@@ -36,9 +40,12 @@
   ],
   [
    "delta-20261202T151655Z.tar.zst"
+  ],
+  [
+   "delta-20261202T152448Z.tar.zst"
   ]
  ],
- "updated": "20261202T151655Z",
+ "updated": "20261202T152448Z",
  "base": "20261202T144446Z",
  "previous": [
   [
