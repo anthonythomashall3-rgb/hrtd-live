@@ -3,14 +3,21 @@
   [
    "base-20261202T144446Z.tar.zst.part00",
    "40a44598d51c2c3817eda215c33903611e282194ecb284b8b2f206f6e517dfc5"
+  ],
+  [
+   "delta-20261202T144737Z.tar.zst",
+   "395b39e13dbb3336c1bd9b299ffc8dc6c524f87727c652bdf7f39a8f0ab04831"
   ]
  ],
  "order": [
   [
    "base-20261202T144446Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261202T144737Z.tar.zst"
   ]
  ],
- "updated": "20261202T144446Z",
+ "updated": "20261202T144737Z",
  "base": "20261202T144446Z",
  "previous": [
   [
