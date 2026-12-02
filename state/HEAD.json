@@ -15,6 +15,10 @@
   [
    "delta-20261202T170700Z.tar.zst",
    "8bc25c91b7d380e89a2c18958357793698a9db64938ee09d44befa862fa305aa"
+  ],
+  [
+   "delta-20261202T171432Z.tar.zst",
+   "d62ffe00c2aad2d7fde6d98d2f9f315bfed4d271e5afdf03b040a1fc91d4b4fb"
   ]
  ],
  "order": [
@@ -29,9 +33,12 @@
   ],
   [
    "delta-20261202T170700Z.tar.zst"
+  ],
+  [
+   "delta-20261202T171432Z.tar.zst"
   ]
  ],
- "updated": "20261202T170700Z",
+ "updated": "20261202T171432Z",
  "base": "20261202T164418Z",
  "previous": [
   [
