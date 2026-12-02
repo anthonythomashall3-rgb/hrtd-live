@@ -11,6 +11,10 @@
   [
    "delta-20261202T175540Z.tar.zst",
    "c79cabbeb84d4146e3bd98b2077e2c874e9bd7d1e1562e4f4b40b80012288313"
+  ],
+  [
+   "delta-20261202T180259Z.tar.zst",
+   "c1c558f66676615b2412cc5365794949198f1371232a96b49ce8c03f685bb16e"
   ]
  ],
  "order": [
@@ -22,9 +26,12 @@
   ],
   [
    "delta-20261202T175540Z.tar.zst"
+  ],
+  [
+   "delta-20261202T180259Z.tar.zst"
   ]
  ],
- "updated": "20261202T175540Z",
+ "updated": "20261202T180259Z",
  "base": "20261202T174424Z",
  "previous": [
   [
