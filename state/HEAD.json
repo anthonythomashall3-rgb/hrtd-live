@@ -31,6 +31,10 @@
   [
    "delta-20261202T143700Z.tar.zst",
    "ddbb011ebcdf2ae24191f423a0ea87fe1832da3345e3f9724a04c1ec378999e4"
+  ],
+  [
+   "delta-20261202T144431Z.tar.zst",
+   "73e0c652f9dba5a27b4271566d79eb4b8a3c6620bac4dbdee23b86a3e922a1a2"
   ]
  ],
  "order": [
@@ -57,9 +61,12 @@
   ],
   [
    "delta-20261202T143700Z.tar.zst"
+  ],
+  [
+   "delta-20261202T144431Z.tar.zst"
   ]
  ],
- "updated": "20261202T143700Z",
+ "updated": "20261202T144431Z",
  "base": "20261202T135424Z",
  "previous": [
   [
