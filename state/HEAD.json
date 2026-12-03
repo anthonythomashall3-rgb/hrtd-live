@@ -19,6 +19,10 @@
   [
    "delta-20261203T072652Z.tar.zst",
    "73fcd022d0513afb03e3fde0afff1766edbfa7c9a2864265ae7182ede310e34d"
+  ],
+  [
+   "delta-20261203T074007Z.tar.zst",
+   "1e435a070f8cf08dfb27f339b2c80034d6dbab9e7eb1a56b68dbee41f63d4b3b"
   ]
  ],
  "order": [
@@ -36,9 +40,12 @@
   ],
   [
    "delta-20261203T072652Z.tar.zst"
+  ],
+  [
+   "delta-20261203T074007Z.tar.zst"
   ]
  ],
- "updated": "20261203T072652Z",
+ "updated": "20261203T074007Z",
  "base": "20261203T060552Z",
  "previous": [
   [
