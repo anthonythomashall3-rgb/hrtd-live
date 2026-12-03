@@ -3,14 +3,21 @@
   [
    "base-20261203T020735Z.tar.zst.part00",
    "69f9b878d6ef58e1ed4691e05a93af39a0dcfa1207414643965ac109c0e253ec"
+  ],
+  [
+   "delta-20261203T022845Z.tar.zst",
+   "ec2cb21031ba1b885be1bf0a8de26b1e3115547740923459d6ae55879937fcbc"
   ]
  ],
  "order": [
   [
    "base-20261203T020735Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261203T022845Z.tar.zst"
   ]
  ],
- "updated": "20261203T020735Z",
+ "updated": "20261203T022845Z",
  "base": "20261203T020735Z",
  "previous": [
   [
