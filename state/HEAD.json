@@ -3,14 +3,21 @@
   [
    "base-20261203T140849Z.tar.zst.part00",
    "a796291d42b90109d81c1cec7c8222b896514df6d8c40fcb3e184a5d977861b2"
+  ],
+  [
+   "delta-20261203T141857Z.tar.zst",
+   "2dc6da91a5c0c279e919d74dd8d8d978200e969a273cac5d7636261fd56de9b1"
   ]
  ],
  "order": [
   [
    "base-20261203T140849Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261203T141857Z.tar.zst"
   ]
  ],
- "updated": "20261203T140849Z",
+ "updated": "20261203T141857Z",
  "base": "20261203T140849Z",
  "previous": [
   [
