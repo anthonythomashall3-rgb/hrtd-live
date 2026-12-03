@@ -3,14 +3,21 @@
   [
    "base-20261203T163900Z.tar.zst.part00",
    "0654af5134efe5a36e4243b2b971dbcc37acd215088070cc32db6a300334007b"
+  ],
+  [
+   "delta-20261203T165441Z.tar.zst",
+   "5f3bdbe576025925a8ead68f4ba872546247461ec2ca0c29bbb8a5d45eff5987"
   ]
  ],
  "order": [
   [
    "base-20261203T163900Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261203T165441Z.tar.zst"
   ]
  ],
- "updated": "20261203T163900Z",
+ "updated": "20261203T165441Z",
  "base": "20261203T163900Z",
  "previous": [
   [
