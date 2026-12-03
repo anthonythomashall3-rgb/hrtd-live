@@ -23,6 +23,10 @@
   [
    "delta-20261203T214700Z.tar.zst",
    "5122a37f092b3ec2e5e03bed034ab2720cc49c88eddf39c5a8411489c5b884dc"
+  ],
+  [
+   "delta-20261203T221151Z.tar.zst",
+   "cb0b5cbf51f87b5c5399222a15e81c97baeb96b157c94c769c65f08f0e2c13a6"
   ]
  ],
  "order": [
@@ -43,9 +47,12 @@
   ],
   [
    "delta-20261203T214700Z.tar.zst"
+  ],
+  [
+   "delta-20261203T221151Z.tar.zst"
   ]
  ],
- "updated": "20261203T214700Z",
+ "updated": "20261203T221151Z",
  "base": "20261203T194642Z",
  "previous": [
   [
