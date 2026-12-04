@@ -3,14 +3,21 @@
   [
    "base-20261204T170248Z.tar.zst.part00",
    "ffa9e5fadf278b1cc6b10f3f052ca1ceed5ec7ab5ef520f4af1d2812b5ab5e7a"
+  ],
+  [
+   "delta-20261204T174957Z.tar.zst",
+   "b6021f3ff744ff4f8176e6d4969e4ed1c9f63d5c2bee2e5461656e0fdfc9dca5"
   ]
  ],
  "order": [
   [
    "base-20261204T170248Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261204T174957Z.tar.zst"
   ]
  ],
- "updated": "20261204T170248Z",
+ "updated": "20261204T174957Z",
  "base": "20261204T170248Z",
  "previous": [
   [
