@@ -7,6 +7,10 @@
   [
    "delta-20261204T151551Z.tar.zst",
    "b9780406e241e33f4d75aa51c7fbf2ec92292a0bc777f40ef5109e62789c9945"
+  ],
+  [
+   "delta-20261204T153004Z.tar.zst",
+   "bd8ebeba93af05d1d46de2bcce93d21dd8ded5788bda11a90512c5d501574867"
   ]
  ],
  "order": [
@@ -15,9 +19,12 @@
   ],
   [
    "delta-20261204T151551Z.tar.zst"
+  ],
+  [
+   "delta-20261204T153004Z.tar.zst"
   ]
  ],
- "updated": "20261204T151551Z",
+ "updated": "20261204T153004Z",
  "base": "20261204T144527Z",
  "previous": [
   [
