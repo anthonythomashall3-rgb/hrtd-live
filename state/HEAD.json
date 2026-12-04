@@ -3,14 +3,21 @@
   [
    "base-20261204T144527Z.tar.zst.part00",
    "732007391db42c8da454ad97a844cf7f69334d53220828e2ebe9ba105226d231"
+  ],
+  [
+   "delta-20261204T151551Z.tar.zst",
+   "b9780406e241e33f4d75aa51c7fbf2ec92292a0bc777f40ef5109e62789c9945"
   ]
  ],
  "order": [
   [
    "base-20261204T144527Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261204T151551Z.tar.zst"
   ]
  ],
- "updated": "20261204T144527Z",
+ "updated": "20261204T151551Z",
  "base": "20261204T144527Z",
  "previous": [
   [
