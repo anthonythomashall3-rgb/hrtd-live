@@ -19,6 +19,10 @@
   [
    "delta-20261204T162547Z.tar.zst",
    "19357dc14341153cb9e05e7584896824b1eeb016d91da46b778446fdf2bc685f"
+  ],
+  [
+   "delta-20261204T163908Z.tar.zst",
+   "3e8de4585022c413c81e36955c754dd3fd299f55705e87e08adb665189440ae0"
   ]
  ],
  "order": [
@@ -36,9 +40,12 @@
   ],
   [
    "delta-20261204T162547Z.tar.zst"
+  ],
+  [
+   "delta-20261204T163908Z.tar.zst"
   ]
  ],
- "updated": "20261204T162547Z",
+ "updated": "20261204T163908Z",
  "base": "20261204T144527Z",
  "previous": [
   [
