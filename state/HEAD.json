@@ -3,14 +3,21 @@
   [
    "base-20261205T010354Z.tar.zst.part00",
    "d57e8898774345f19606e17343c70a173047a4fd97f88a091e2f3b648b49b00d"
+  ],
+  [
+   "delta-20261205T011849Z.tar.zst",
+   "f30fa7d7858e9026708e03bac1bb0496bf861876a43e406d95dc5b413eb01219"
   ]
  ],
  "order": [
   [
    "base-20261205T010354Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261205T011849Z.tar.zst"
   ]
  ],
- "updated": "20261205T010354Z",
+ "updated": "20261205T011849Z",
  "base": "20261205T010354Z",
  "previous": [
   [
