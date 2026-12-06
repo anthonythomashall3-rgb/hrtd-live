@@ -11,6 +11,10 @@
   [
    "delta-20261206T200700Z.tar.zst",
    "97f7ecd578f73f00c80fbf24fdc944ee0a7db17267d3f51cf1f3fa838355583c"
+  ],
+  [
+   "delta-20261206T205218Z.tar.zst",
+   "c30142a2dd037a75d509f584f2568d20cbfaf9ec1e774e6dee146ee9e44816cb"
   ]
  ],
  "order": [
@@ -22,9 +26,12 @@
   ],
   [
    "delta-20261206T200700Z.tar.zst"
+  ],
+  [
+   "delta-20261206T205218Z.tar.zst"
   ]
  ],
- "updated": "20261206T200700Z",
+ "updated": "20261206T205218Z",
  "base": "20261206T183614Z",
  "previous": [
   [
