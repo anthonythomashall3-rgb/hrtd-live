@@ -11,6 +11,10 @@
   [
    "delta-20261207T233554Z.tar.zst",
    "e539844f7e1162efdf4d473bf8a769d2a5aa2dbb5de137a0da57ed2db3022f96"
+  ],
+  [
+   "delta-20261207T234332Z.tar.zst",
+   "c4d5303caa7623e75d277d9f4e7ab4e536fd7ea38fd2a054d3ee17cff0bdf2bc"
   ]
  ],
  "order": [
@@ -22,9 +26,12 @@
   ],
   [
    "delta-20261207T233554Z.tar.zst"
+  ],
+  [
+   "delta-20261207T234332Z.tar.zst"
   ]
  ],
- "updated": "20261207T233554Z",
+ "updated": "20261207T234332Z",
  "base": "20261207T232007Z",
  "previous": [
   [
