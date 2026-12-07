@@ -3,14 +3,21 @@
   [
    "base-20261207T011203Z.tar.zst.part00",
    "cafbdb410267073b29a4ac66fc20233e32cd62f5ac9bb4a4107bf86a7e20b4ac"
+  ],
+  [
+   "delta-20261207T015917Z.tar.zst",
+   "466afee3e3038faf25d319422e2031776acede1348481b8ca72dd691af163bc9"
   ]
  ],
  "order": [
   [
    "base-20261207T011203Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261207T015917Z.tar.zst"
   ]
  ],
- "updated": "20261207T011203Z",
+ "updated": "20261207T015917Z",
  "base": "20261207T011203Z",
  "previous": [
   [
