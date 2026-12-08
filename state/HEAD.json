@@ -23,6 +23,10 @@
   [
    "delta-20261208T175658Z.tar.zst",
    "3d35310629373dd1ee2f0579a427b7dd756fa6fde1d692e57ca20989aa718dbf"
+  ],
+  [
+   "delta-20261208T180659Z.tar.zst",
+   "27b1682f0c3247f75344406d4c402c33aef1271d0be26462c953c9acc4cf8a04"
   ]
  ],
  "order": [
@@ -43,9 +47,12 @@
   ],
   [
    "delta-20261208T175658Z.tar.zst"
+  ],
+  [
+   "delta-20261208T180659Z.tar.zst"
   ]
  ],
- "updated": "20261208T175658Z",
+ "updated": "20261208T180659Z",
  "base": "20261208T154457Z",
  "previous": [
   [
