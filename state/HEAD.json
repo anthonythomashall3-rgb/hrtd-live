@@ -27,6 +27,10 @@
   [
    "delta-20261208T021603Z.tar.zst",
    "8d6d381315bcb89ddbc8ffbb6353958d037ad7bfce254181087fc460fb4bdfae"
+  ],
+  [
+   "delta-20261208T022353Z.tar.zst",
+   "f0f24c06ac614fb13c284a691305c91a15f07028f09df5b149664f692307edd0"
   ]
  ],
  "order": [
@@ -50,9 +54,12 @@
   ],
   [
    "delta-20261208T021603Z.tar.zst"
+  ],
+  [
+   "delta-20261208T022353Z.tar.zst"
   ]
  ],
- "updated": "20261208T021603Z",
+ "updated": "20261208T022353Z",
  "base": "20261208T013434Z",
  "previous": [
   [
