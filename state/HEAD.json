@@ -3,14 +3,21 @@
   [
    "base-20261208T105342Z.tar.zst.part00",
    "9eff5a90a112659f657d22fd30d9bdb4f6e4b0e8b966042a9496c926286c5539"
+  ],
+  [
+   "delta-20261208T110243Z.tar.zst",
+   "7d1b874e8642d31cd5f2e5dd7883677c3353df62535a1b3147f88c84813c2629"
   ]
  ],
  "order": [
   [
    "base-20261208T105342Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261208T110243Z.tar.zst"
   ]
  ],
- "updated": "20261208T105342Z",
+ "updated": "20261208T110243Z",
  "base": "20261208T105342Z",
  "previous": [
   [
