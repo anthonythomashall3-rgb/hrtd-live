@@ -19,6 +19,10 @@
   [
    "delta-20261208T030405Z.tar.zst",
    "ca9523f45c7469b75e039bcf4bf11a6c76fb614654582494a60a6ed09d24c1eb"
+  ],
+  [
+   "delta-20261208T030650Z.tar.zst",
+   "ce5857099b9a8f2406db092811a4aa9b3d960237d59efc33c9a1d264ef5d1f6a"
   ]
  ],
  "order": [
@@ -36,9 +40,12 @@
   ],
   [
    "delta-20261208T030405Z.tar.zst"
+  ],
+  [
+   "delta-20261208T030650Z.tar.zst"
   ]
  ],
- "updated": "20261208T030405Z",
+ "updated": "20261208T030650Z",
  "base": "20261208T023228Z",
  "previous": [
   [
