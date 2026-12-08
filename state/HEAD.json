@@ -11,6 +11,10 @@
   [
    "delta-20261208T165345Z.tar.zst",
    "2633732a3e5e4e6b6c0fb128a1666a01f29fc3a2ed965e50d0fc71db31d9e7ef"
+  ],
+  [
+   "delta-20261208T170141Z.tar.zst",
+   "9347307dfec6cd1d303a2d776bff363acf1e93e3fbe899df81b671eef45ce15b"
   ]
  ],
  "order": [
@@ -22,9 +26,12 @@
   ],
   [
    "delta-20261208T165345Z.tar.zst"
+  ],
+  [
+   "delta-20261208T170141Z.tar.zst"
   ]
  ],
- "updated": "20261208T165345Z",
+ "updated": "20261208T170141Z",
  "base": "20261208T154457Z",
  "previous": [
   [
