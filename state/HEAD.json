@@ -3,14 +3,21 @@
   [
    "base-20261209T160353Z.tar.zst.part00",
    "2491fa1acb1153bbf83503fab5d8493fed766d93103442cc2eac221b52c92638"
+  ],
+  [
+   "delta-20261209T161305Z.tar.zst",
+   "eb8942a29b6b7c7645b34b7cdc76eb8ad5f50201fb1fd92d5a8a23fd7287224a"
   ]
  ],
  "order": [
   [
    "base-20261209T160353Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261209T161305Z.tar.zst"
   ]
  ],
- "updated": "20261209T160353Z",
+ "updated": "20261209T161305Z",
  "base": "20261209T160353Z",
  "previous": [
   [
