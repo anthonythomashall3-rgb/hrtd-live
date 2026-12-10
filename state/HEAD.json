@@ -23,6 +23,10 @@
   [
    "delta-20261210T205905Z.tar.zst",
    "076f646d6038950c782902f3fdabb9ef08a0a7e82876d73a5a073a670f88c1aa"
+  ],
+  [
+   "delta-20261210T210710Z.tar.zst",
+   "4760b671e2c26348d3c369dc08e06c843d8db189ab5de25ec8de21a670cd5839"
   ]
  ],
  "order": [
@@ -43,9 +47,12 @@
   ],
   [
    "delta-20261210T205905Z.tar.zst"
+  ],
+  [
+   "delta-20261210T210710Z.tar.zst"
   ]
  ],
- "updated": "20261210T205905Z",
+ "updated": "20261210T210710Z",
  "base": "20261210T202807Z",
  "previous": [
   [
