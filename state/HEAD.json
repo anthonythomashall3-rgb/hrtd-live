@@ -31,6 +31,10 @@
   [
    "delta-20261210T144310Z.tar.zst",
    "b496578d4e569702a41677aa261f69ee0c142e9341c254ae7006a3c2518ee141"
+  ],
+  [
+   "delta-20261210T145000Z.tar.zst",
+   "2cdb5cf5aca3542adbca75472400d7a2ea4374685465a4e48e171ef082120559"
   ]
  ],
  "order": [
@@ -57,9 +61,12 @@
   ],
   [
    "delta-20261210T144310Z.tar.zst"
+  ],
+  [
+   "delta-20261210T145000Z.tar.zst"
   ]
  ],
- "updated": "20261210T144310Z",
+ "updated": "20261210T145000Z",
  "base": "20261210T140448Z",
  "previous": [
   [
