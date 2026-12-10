@@ -3,14 +3,21 @@
   [
    "base-20261210T145013Z.tar.zst.part00",
    "dd8f079a4152d4d26df63af775c5568f27f37cc9b46376784c3dddf2209b4f0c"
+  ],
+  [
+   "delta-20261210T145701Z.tar.zst",
+   "d6cfb80f449d198831dd54c65e5e4443a3bf4d07a7bb2efed84b09df4b6d7469"
   ]
  ],
  "order": [
   [
    "base-20261210T145013Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261210T145701Z.tar.zst"
   ]
  ],
- "updated": "20261210T145013Z",
+ "updated": "20261210T145701Z",
  "base": "20261210T145013Z",
  "previous": [
   [
