@@ -3,14 +3,21 @@
   [
    "base-20261210T222400Z.tar.zst.part00",
    "eee4905ad53423582c51af411da6b854567261db5f9d8938032c5bd6c07c9d96"
+  ],
+  [
+   "delta-20261210T223111Z.tar.zst",
+   "921ff35c52417575a0c9c69567604cd4f5f7645248837fede6f20056285a029e"
   ]
  ],
  "order": [
   [
    "base-20261210T222400Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261210T223111Z.tar.zst"
   ]
  ],
- "updated": "20261210T222400Z",
+ "updated": "20261210T223111Z",
  "base": "20261210T222400Z",
  "previous": [
   [
