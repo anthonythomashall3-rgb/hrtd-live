@@ -11,6 +11,10 @@
   [
    "delta-20261210T223753Z.tar.zst",
    "d990ee23955aa369fa77174da95476dd1d31b1dfd5145652d9bc7ecfed5ad282"
+  ],
+  [
+   "delta-20261210T225101Z.tar.zst",
+   "54c041aef1bf30e5f92f1115581c99d45789945e1e8824a3c0e8bc583e77c1b8"
   ]
  ],
  "order": [
@@ -22,9 +26,12 @@
   ],
   [
    "delta-20261210T223753Z.tar.zst"
+  ],
+  [
+   "delta-20261210T225101Z.tar.zst"
   ]
  ],
- "updated": "20261210T223753Z",
+ "updated": "20261210T225101Z",
  "base": "20261210T222400Z",
  "previous": [
   [
