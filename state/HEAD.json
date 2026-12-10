@@ -7,6 +7,10 @@
   [
    "delta-20261210T145701Z.tar.zst",
    "d6cfb80f449d198831dd54c65e5e4443a3bf4d07a7bb2efed84b09df4b6d7469"
+  ],
+  [
+   "delta-20261210T150627Z.tar.zst",
+   "02ef710fb3c7846920ffc70e5d8ed42783eb6f2dd5fa4e97f2bb397571ed1ef8"
   ]
  ],
  "order": [
@@ -15,9 +19,12 @@
   ],
   [
    "delta-20261210T145701Z.tar.zst"
+  ],
+  [
+   "delta-20261210T150627Z.tar.zst"
   ]
  ],
- "updated": "20261210T145701Z",
+ "updated": "20261210T150627Z",
  "base": "20261210T145013Z",
  "previous": [
   [
