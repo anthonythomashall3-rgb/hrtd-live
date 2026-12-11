@@ -3,14 +3,21 @@
   [
    "base-20261211T172304Z.tar.zst.part00",
    "f2c1ec2962e46b0236cf7e5cd46cb92af38eb5aac26b7d9a21a04b973eaec316"
+  ],
+  [
+   "delta-20261211T172650Z.tar.zst",
+   "9df2987290477aaf62e9057526e7cff0e589f755a8c4e47375de14008561ffee"
   ]
  ],
  "order": [
   [
    "base-20261211T172304Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261211T172650Z.tar.zst"
   ]
  ],
- "updated": "20261211T172304Z",
+ "updated": "20261211T172650Z",
  "base": "20261211T172304Z",
  "previous": [
   [
