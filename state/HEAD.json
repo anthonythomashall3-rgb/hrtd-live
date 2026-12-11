@@ -31,6 +31,10 @@
   [
    "delta-20261211T050334Z.tar.zst",
    "0e17d3c110eae4307697d99b8f8ba7350b414926e0e35293da8d5ef9b37945c9"
+  ],
+  [
+   "delta-20261211T051102Z.tar.zst",
+   "336f7565d4dccb41e8876de8134c3c407453a336e74ace330d50cf26a22f4ebd"
   ]
  ],
  "order": [
@@ -57,9 +61,12 @@
   ],
   [
    "delta-20261211T050334Z.tar.zst"
+  ],
+  [
+   "delta-20261211T051102Z.tar.zst"
   ]
  ],
- "updated": "20261211T050334Z",
+ "updated": "20261211T051102Z",
  "base": "20261211T041401Z",
  "previous": [
   [
