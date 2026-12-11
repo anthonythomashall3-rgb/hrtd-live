@@ -3,14 +3,21 @@
   [
    "base-20261211T090348Z.tar.zst.part00",
    "3ce60f666e5ed8223cbeef896831e3d0715986c5a3e7946c90b4c3d3790999cc"
+  ],
+  [
+   "delta-20261211T093607Z.tar.zst",
+   "99593fe8eb4264017131ba86f3a670a125f51f152797c2c1cf519ba5e27fddcd"
   ]
  ],
  "order": [
   [
    "base-20261211T090348Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261211T093607Z.tar.zst"
   ]
  ],
- "updated": "20261211T090348Z",
+ "updated": "20261211T093607Z",
  "base": "20261211T090348Z",
  "previous": [
   [
