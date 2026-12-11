@@ -3,14 +3,21 @@
   [
    "base-20261211T121113Z.tar.zst.part00",
    "41e76c4472e48540439736eca7b20d5c7bddb95cb68394dab17b7dc8cb1f96be"
+  ],
+  [
+   "delta-20261211T122453Z.tar.zst",
+   "b9f8e7938e6bd69a3b7efc4493e6f409bf87a7161125fa1eec71e6c1a53d5bac"
   ]
  ],
  "order": [
   [
    "base-20261211T121113Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261211T122453Z.tar.zst"
   ]
  ],
- "updated": "20261211T121113Z",
+ "updated": "20261211T122453Z",
  "base": "20261211T121113Z",
  "previous": [
   [
