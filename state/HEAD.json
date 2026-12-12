@@ -27,6 +27,10 @@
   [
    "delta-20261212T230900Z.tar.zst",
    "ea97110f2fc2e3428c2208a326866fff59b9e5246d53309726d69b652dec88d3"
+  ],
+  [
+   "delta-20261212T235900Z.tar.zst",
+   "6d85cbe3a3efd6636014cb08789e08d70c6ea68d4b656abcc79d903241b994ef"
   ]
  ],
  "order": [
@@ -50,9 +54,12 @@
   ],
   [
    "delta-20261212T230900Z.tar.zst"
+  ],
+  [
+   "delta-20261212T235900Z.tar.zst"
   ]
  ],
- "updated": "20261212T230900Z",
+ "updated": "20261212T235900Z",
  "base": "20261212T185008Z",
  "previous": [
   [
