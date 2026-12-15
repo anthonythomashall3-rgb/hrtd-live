@@ -31,6 +31,10 @@
   [
    "delta-20261215T144147Z.tar.zst",
    "c553388592e6280536b690ac7c794ed9372e58268ca6b5482e2d36b1437e6c50"
+  ],
+  [
+   "delta-20261215T144830Z.tar.zst",
+   "315c2928438bf7a7d3d144f2c8f570de83d04ac39124025c2fedaaa85dcec656"
   ]
  ],
  "order": [
@@ -57,9 +61,12 @@
   ],
   [
    "delta-20261215T144147Z.tar.zst"
+  ],
+  [
+   "delta-20261215T144830Z.tar.zst"
   ]
  ],
- "updated": "20261215T144147Z",
+ "updated": "20261215T144830Z",
  "base": "20261215T120541Z",
  "previous": [
   [
