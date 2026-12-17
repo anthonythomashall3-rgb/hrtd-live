@@ -7,6 +7,10 @@
   [
    "delta-20261217T210543Z.tar.zst",
    "025b0cd1095b29da0938e743e600a74254d52046f8ad4c25d07c7e278409dacf"
+  ],
+  [
+   "delta-20261217T210815Z.tar.zst",
+   "acecc70569b3b75fd717a9d8f12611b2533fe87fc6dae4f13b7f9844e60eca41"
   ]
  ],
  "order": [
@@ -15,9 +19,12 @@
   ],
   [
    "delta-20261217T210543Z.tar.zst"
+  ],
+  [
+   "delta-20261217T210815Z.tar.zst"
   ]
  ],
- "updated": "20261217T210543Z",
+ "updated": "20261217T210815Z",
  "base": "20261217T210347Z",
  "previous": [
   [
