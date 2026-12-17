@@ -3,14 +3,21 @@
   [
    "base-20261217T210347Z.tar.zst.part00",
    "7112131a9f1bf48a4f221cb6560f38a153cbef92084726eb945683a8ad7b32aa"
+  ],
+  [
+   "delta-20261217T210543Z.tar.zst",
+   "025b0cd1095b29da0938e743e600a74254d52046f8ad4c25d07c7e278409dacf"
   ]
  ],
  "order": [
   [
    "base-20261217T210347Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261217T210543Z.tar.zst"
   ]
  ],
- "updated": "20261217T210347Z",
+ "updated": "20261217T210543Z",
  "base": "20261217T210347Z",
  "previous": [
   [
