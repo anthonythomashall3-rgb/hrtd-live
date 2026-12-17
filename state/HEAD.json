@@ -11,6 +11,10 @@
   [
    "delta-20261217T090256Z.tar.zst",
    "fd04c619055c6d8584faabb18afa44dbf95c8149b35cd4ced6c251c6cd789455"
+  ],
+  [
+   "delta-20261217T090953Z.tar.zst",
+   "a3ee7d6f33cd81bc9332c3174fc0fd0ea68a6f33cafd3e67ddefe1404437bd4d"
   ]
  ],
  "order": [
@@ -22,9 +26,12 @@
   ],
   [
    "delta-20261217T090256Z.tar.zst"
+  ],
+  [
+   "delta-20261217T090953Z.tar.zst"
   ]
  ],
- "updated": "20261217T090256Z",
+ "updated": "20261217T090953Z",
  "base": "20261217T073226Z",
  "previous": [
   [
