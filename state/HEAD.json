@@ -3,14 +3,21 @@
   [
    "base-20261218T123500Z.tar.zst.part00",
    "2afc26a6516360acbde78aeebd8ba52b1d1eb31322ba4ffd8ca105fb6bdbed78"
+  ],
+  [
+   "delta-20261218T131042Z.tar.zst",
+   "764eb9c75f9e332138d3aa81bc35f262613400239ae0ec2f58e66a9cfae65107"
   ]
  ],
  "order": [
   [
    "base-20261218T123500Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261218T131042Z.tar.zst"
   ]
  ],
- "updated": "20261218T123500Z",
+ "updated": "20261218T131042Z",
  "base": "20261218T123500Z",
  "previous": [
   [
