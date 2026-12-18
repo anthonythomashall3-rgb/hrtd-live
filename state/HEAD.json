@@ -1,6 +1,19 @@
 {
  "assets": [
   [
+   "base-20261218T235356Z.tar.zst.part00",
+   "3ccc42de21ab0619afe5e39a03f5fe8d03833f72984cacd7c3a4140de9e7c87f"
+  ]
+ ],
+ "order": [
+  [
+   "base-20261218T235356Z.tar.zst.part00"
+  ]
+ ],
+ "updated": "20261218T235356Z",
+ "base": "20261218T235356Z",
+ "previous": [
+  [
    "base-20261218T223344Z.tar.zst.part00",
    "669fc783ea83309e9d38c6d8a1380223690d48447e985059a1c6638b62c24610"
   ],
@@ -35,75 +48,6 @@
   [
    "delta-20261218T235349Z.tar.zst",
    "9ac8520f078e8ac8fcdf7df6caa72f36439d1ef9535ceeee56a4555be71a5470"
-  ]
- ],
- "order": [
-  [
-   "base-20261218T223344Z.tar.zst.part00"
-  ],
-  [
-   "delta-20261218T224123Z.tar.zst"
-  ],
-  [
-   "delta-20261218T224842Z.tar.zst"
-  ],
-  [
-   "delta-20261218T225558Z.tar.zst"
-  ],
-  [
-   "delta-20261218T230926Z.tar.zst"
-  ],
-  [
-   "delta-20261218T231629Z.tar.zst"
-  ],
-  [
-   "delta-20261218T232352Z.tar.zst"
-  ],
-  [
-   "delta-20261218T234701Z.tar.zst"
-  ],
-  [
-   "delta-20261218T235349Z.tar.zst"
-  ]
- ],
- "updated": "20261218T235349Z",
- "base": "20261218T223344Z",
- "previous": [
-  [
-   "base-20261218T214501Z.tar.zst.part00",
-   "1f35a3635277c0a93acf7fe1a25dc4008c878c8c032b2fe47cd92d20538f39ba"
-  ],
-  [
-   "delta-20261218T214747Z.tar.zst",
-   "257d04ecd8074ffdce9e9867e6e304a1079771539d1b7733fd8bbb7cb82fc7f1"
-  ],
-  [
-   "delta-20261218T215437Z.tar.zst",
-   "480992e10417a36af8aab0a719d1068f271ac45e2ca915de4a18fc13ddbf478c"
-  ],
-  [
-   "delta-20261218T215659Z.tar.zst",
-   "f3255da978c5df1516cead141bd0f7f87814f3600e04142f04af16dfe6f13b61"
-  ],
-  [
-   "delta-20261218T220341Z.tar.zst",
-   "5d66b466c2f7166d50729aa53bb36446cb47c2ba7d23ceb2a704540eb96a4e00"
-  ],
-  [
-   "delta-20261218T220607Z.tar.zst",
-   "386c55e387cceafa97c14dceb15a11a632f4f5237a0d0e0df9319fd853d08f6e"
-  ],
-  [
-   "delta-20261218T221917Z.tar.zst",
-   "02c427cd2dd5e1d3d08d80b8fb09c3a2b77a26b9212363baaa6841f00e55b12d"
-  ],
-  [
-   "delta-20261218T222628Z.tar.zst",
-   "604ff5f672508f501cf10909a4d3c6c3f55b35f99d76792eee3b21b58acb2bda"
-  ],
-  [
-   "delta-20261218T223330Z.tar.zst",
-   "a12c38a8c74b3ca193fcd30d0b45a98491cb3cdc2cb1ec0a5ad9abcf8c72d813"
   ]
  ]
 }
