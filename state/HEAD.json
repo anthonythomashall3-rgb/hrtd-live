@@ -7,6 +7,10 @@
   [
    "delta-20261218T182608Z.tar.zst",
    "882d5bb1d9f61a4a27266855e2b0dc8992c47d8f23f9457e748a25fe9b3ce0f7"
+  ],
+  [
+   "delta-20261218T184216Z.tar.zst",
+   "d15863cb3fab6aa91eee76ff432fb27cffdce05730da1bb7f5b09e63351c190d"
   ]
  ],
  "order": [
@@ -15,9 +19,12 @@
   ],
   [
    "delta-20261218T182608Z.tar.zst"
+  ],
+  [
+   "delta-20261218T184216Z.tar.zst"
   ]
  ],
- "updated": "20261218T182608Z",
+ "updated": "20261218T184216Z",
  "base": "20261218T181756Z",
  "previous": [
   [
