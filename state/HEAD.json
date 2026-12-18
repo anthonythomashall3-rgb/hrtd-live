@@ -3,14 +3,21 @@
   [
    "base-20261218T181756Z.tar.zst.part00",
    "dadfb0ec1cad8d3623cc0c2c8bbe945ae9d57b65a7b82c186ae67aab3bd6fa1d"
+  ],
+  [
+   "delta-20261218T182608Z.tar.zst",
+   "882d5bb1d9f61a4a27266855e2b0dc8992c47d8f23f9457e748a25fe9b3ce0f7"
   ]
  ],
  "order": [
   [
    "base-20261218T181756Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261218T182608Z.tar.zst"
   ]
  ],
- "updated": "20261218T181756Z",
+ "updated": "20261218T182608Z",
  "base": "20261218T181756Z",
  "previous": [
   [
