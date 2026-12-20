@@ -3,14 +3,21 @@
   [
    "base-20261220T135001Z.tar.zst.part00",
    "47d747c9c1c2000e54a73ff0b7e0723e30660feaf571aca4877b18e30e73686c"
+  ],
+  [
+   "delta-20261220T144016Z.tar.zst",
+   "1f0342ab0eab4f822109b3de9295052fd919ef4e7c6c1af301546bf8e6cc7428"
   ]
  ],
  "order": [
   [
    "base-20261220T135001Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261220T144016Z.tar.zst"
   ]
  ],
- "updated": "20261220T135001Z",
+ "updated": "20261220T144016Z",
  "base": "20261220T135001Z",
  "previous": [
   [
