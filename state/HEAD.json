@@ -3,14 +3,21 @@
   [
    "base-20261221T140640Z.tar.zst.part00",
    "63a4d214759f80a28231e8419e1f912bd44ab62df67a2a3db5e1d9094a132be0"
+  ],
+  [
+   "delta-20261221T141605Z.tar.zst",
+   "c04ed7c0f0c603ddbbf2a81aecbc5d66e84dde3128f216dfea64fb2135e44421"
   ]
  ],
  "order": [
   [
    "base-20261221T140640Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261221T141605Z.tar.zst"
   ]
  ],
- "updated": "20261221T140640Z",
+ "updated": "20261221T141605Z",
  "base": "20261221T140640Z",
  "previous": [
   [
