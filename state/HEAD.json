@@ -11,6 +11,10 @@
   [
    "delta-20261222T130500Z.tar.zst",
    "6ba95268cd8da3bf8475a517217cf231ab01a0a57e028115e0a8c7ec74324820"
+  ],
+  [
+   "delta-20261222T134525Z.tar.zst",
+   "10416ffd8db1d9837862b47c80a7415a80a91c449e307058fcf9de9b2410d89e"
   ]
  ],
  "order": [
@@ -22,9 +26,12 @@
   ],
   [
    "delta-20261222T130500Z.tar.zst"
+  ],
+  [
+   "delta-20261222T134525Z.tar.zst"
   ]
  ],
- "updated": "20261222T130500Z",
+ "updated": "20261222T134525Z",
  "base": "20261222T121226Z",
  "previous": [
   [
