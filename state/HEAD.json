@@ -27,6 +27,10 @@
   [
    "delta-20261222T020408Z.tar.zst",
    "a07ffc3efd9b3aaa53b2c32fa61904af1daca65f4fc409bb621c2e49225f357a"
+  ],
+  [
+   "delta-20261222T020555Z.tar.zst",
+   "846a5baca6ac8b471054d7ace8b7ad0b6ac29e5a4eafc992ebfb30a974781293"
   ]
  ],
  "order": [
@@ -50,9 +54,12 @@
   ],
   [
    "delta-20261222T020408Z.tar.zst"
+  ],
+  [
+   "delta-20261222T020555Z.tar.zst"
   ]
  ],
- "updated": "20261222T020408Z",
+ "updated": "20261222T020555Z",
  "base": "20261221T213547Z",
  "previous": [
   [
