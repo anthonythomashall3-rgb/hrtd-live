@@ -3,14 +3,21 @@
   [
    "base-20261223T044725Z.tar.zst.part00",
    "5bdc445a5d0c3470b5eefb178e9cdfaeb300114acda1a6d9a5b638d37221caf0"
+  ],
+  [
+   "delta-20261223T045514Z.tar.zst",
+   "0b999a7b23656519013ff0fcafb0a7678f886ea805fcecbd55f0648748e6f061"
   ]
  ],
  "order": [
   [
    "base-20261223T044725Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261223T045514Z.tar.zst"
   ]
  ],
- "updated": "20261223T044725Z",
+ "updated": "20261223T045514Z",
  "base": "20261223T044725Z",
  "previous": [
   [
