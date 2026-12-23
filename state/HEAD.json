@@ -23,6 +23,10 @@
   [
    "delta-20261223T155300Z.tar.zst",
    "183b55c84dc105e74d1930dc8672543dd06269ac4d602fe94f1e6c05d5ed4fee"
+  ],
+  [
+   "delta-20261223T160008Z.tar.zst",
+   "86e0643c3fd1a870a6a93d7693ae1c18c2924c79719cd562eb62da68ccc1536f"
   ]
  ],
  "order": [
@@ -43,9 +47,12 @@
   ],
   [
    "delta-20261223T155300Z.tar.zst"
+  ],
+  [
+   "delta-20261223T160008Z.tar.zst"
   ]
  ],
- "updated": "20261223T155300Z",
+ "updated": "20261223T160008Z",
  "base": "20261223T145738Z",
  "previous": [
   [
