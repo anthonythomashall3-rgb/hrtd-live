@@ -27,6 +27,10 @@
   [
    "delta-20261223T164507Z.tar.zst",
    "509d39853f3dbc399d7fee0d30064c86c2aa6a5169a4a80f7e3a385c1ef1de4d"
+  ],
+  [
+   "delta-20261223T165320Z.tar.zst",
+   "e8c9b8303b2bbc36360d2f00af4396fcda5bbfac67582e1357ce6b18a6817175"
   ]
  ],
  "order": [
@@ -50,9 +54,12 @@
   ],
   [
    "delta-20261223T164507Z.tar.zst"
+  ],
+  [
+   "delta-20261223T165320Z.tar.zst"
   ]
  ],
- "updated": "20261223T164507Z",
+ "updated": "20261223T165320Z",
  "base": "20261223T160952Z",
  "previous": [
   [
