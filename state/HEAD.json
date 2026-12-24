@@ -19,6 +19,10 @@
   [
    "delta-20261224T092200Z.tar.zst",
    "63a86dce2c0c14ef1a87efdc2f7c166ac8c99fb42b87556870d8ca6fd7eedf25"
+  ],
+  [
+   "delta-20261224T092900Z.tar.zst",
+   "10c06001678eda6c1aa8bd93cd90888caeb547252555b04a3df66f3ec475211e"
   ]
  ],
  "order": [
@@ -36,9 +40,12 @@
   ],
   [
    "delta-20261224T092200Z.tar.zst"
+  ],
+  [
+   "delta-20261224T092900Z.tar.zst"
   ]
  ],
- "updated": "20261224T092200Z",
+ "updated": "20261224T092900Z",
  "base": "20261224T065544Z",
  "previous": [
   [
