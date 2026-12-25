@@ -15,6 +15,10 @@
   [
    "delta-20261225T055314Z.tar.zst",
    "23d6fe1e56479b889ca76ad751c53489b4136f2b3cd2ffbe7e732a34147977ce"
+  ],
+  [
+   "delta-20261225T060900Z.tar.zst",
+   "31b8a7c1a7bf7e63a81cb1c8e92c90e48933985e7be713cb288e135596d83004"
   ]
  ],
  "order": [
@@ -29,9 +33,12 @@
   ],
   [
    "delta-20261225T055314Z.tar.zst"
+  ],
+  [
+   "delta-20261225T060900Z.tar.zst"
   ]
  ],
- "updated": "20261225T055314Z",
+ "updated": "20261225T060900Z",
  "base": "20261225T053058Z",
  "previous": [
   [
