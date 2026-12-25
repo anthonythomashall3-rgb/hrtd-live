@@ -19,6 +19,10 @@
   [
    "delta-20261225T134754Z.tar.zst",
    "9331abba0dbf6cf50ba2017150c63cfec3e31a482aabf3d2126d7110530446cb"
+  ],
+  [
+   "delta-20261225T141033Z.tar.zst",
+   "a46227804ad1d7d9986804777369d21f67f8167a103603b1dfb8e20616817d3d"
   ]
  ],
  "order": [
@@ -36,9 +40,12 @@
   ],
   [
    "delta-20261225T134754Z.tar.zst"
+  ],
+  [
+   "delta-20261225T141033Z.tar.zst"
   ]
  ],
- "updated": "20261225T134754Z",
+ "updated": "20261225T141033Z",
  "base": "20261225T113845Z",
  "previous": [
   [
