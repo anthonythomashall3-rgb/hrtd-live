@@ -31,6 +31,10 @@
   [
    "delta-20261228T140401Z.tar.zst",
    "2be87f34bad95cf8a27e41a7c6ef7260210497bc50ea0262baec74df624e36fe"
+  ],
+  [
+   "delta-20261228T140606Z.tar.zst",
+   "eb3d59bc533213e62e9a5e5ab75fc393cf7a719e6d4a604ec8a967510f910dc2"
   ]
  ],
  "order": [
@@ -57,9 +61,12 @@
   ],
   [
    "delta-20261228T140401Z.tar.zst"
+  ],
+  [
+   "delta-20261228T140606Z.tar.zst"
   ]
  ],
- "updated": "20261228T140401Z",
+ "updated": "20261228T140606Z",
  "base": "20261228T090417Z",
  "previous": [
   [
