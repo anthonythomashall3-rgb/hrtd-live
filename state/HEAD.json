@@ -15,6 +15,10 @@
   [
    "delta-20261228T154238Z.tar.zst",
    "7da1e88fec415383ebe58907e73da3be61bf7392cc9abf917abdbc5a53fad6e6"
+  ],
+  [
+   "delta-20261228T162744Z.tar.zst",
+   "af09e1c16786e2d3510fdd10bc9d4daad158ebcc7836e65174cb98fa4fb39154"
   ]
  ],
  "order": [
@@ -29,9 +33,12 @@
   ],
   [
    "delta-20261228T154238Z.tar.zst"
+  ],
+  [
+   "delta-20261228T162744Z.tar.zst"
   ]
  ],
- "updated": "20261228T154238Z",
+ "updated": "20261228T162744Z",
  "base": "20261228T140613Z",
  "previous": [
   [
