@@ -15,6 +15,10 @@
   [
    "delta-20261228T200416Z.tar.zst",
    "93180d047d3967f6ccf6f25b64f1db15894a22ca15e4b4a3df7ca99e503569da"
+  ],
+  [
+   "delta-20261228T205021Z.tar.zst",
+   "e6d4372d85345b7066cd2ab614ea8c17aac13546c2552b16f065a61fa232da09"
   ]
  ],
  "order": [
@@ -29,9 +33,12 @@
   ],
   [
    "delta-20261228T200416Z.tar.zst"
+  ],
+  [
+   "delta-20261228T205021Z.tar.zst"
   ]
  ],
- "updated": "20261228T200416Z",
+ "updated": "20261228T205021Z",
  "base": "20261228T191405Z",
  "previous": [
   [
