@@ -27,6 +27,10 @@
   [
    "delta-20261228T181050Z.tar.zst",
    "546477feff5624a8aba5b51e6dbb7e172f5d7829292a2912ffd8af463bb9d7ce"
+  ],
+  [
+   "delta-20261228T185707Z.tar.zst",
+   "0fb76077777d9704572155cb618929e0879a46ed8afd8149c4704e571eb9945f"
   ]
  ],
  "order": [
@@ -50,9 +54,12 @@
   ],
   [
    "delta-20261228T181050Z.tar.zst"
+  ],
+  [
+   "delta-20261228T185707Z.tar.zst"
   ]
  ],
- "updated": "20261228T181050Z",
+ "updated": "20261228T185707Z",
  "base": "20261228T140613Z",
  "previous": [
   [
