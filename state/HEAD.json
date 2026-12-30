@@ -31,6 +31,10 @@
   [
    "delta-20261230T104400Z.tar.zst",
    "f44f4cb6358748810c855710f9fc053fe37a14fea1b116d10dfebdf69004cf44"
+  ],
+  [
+   "delta-20261230T110944Z.tar.zst",
+   "b5409f27196ab22deafc76a024e4fc4fe2d3a82d31941413521999a9e41efd41"
   ]
  ],
  "order": [
@@ -57,9 +61,12 @@
   ],
   [
    "delta-20261230T104400Z.tar.zst"
+  ],
+  [
+   "delta-20261230T110944Z.tar.zst"
   ]
  ],
- "updated": "20261230T104400Z",
+ "updated": "20261230T110944Z",
  "base": "20261230T061049Z",
  "previous": [
   [
