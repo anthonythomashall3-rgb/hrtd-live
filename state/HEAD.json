@@ -3,14 +3,21 @@
   [
    "base-20261231T225151Z.tar.zst.part00",
    "7e16a3d7bafc01c139de4c1e237dc2857611e87b0eb377045217a78a02ac8d57"
+  ],
+  [
+   "delta-20261231T233819Z.tar.zst",
+   "ecdaa7d63604f40e5dfdc16b430671457a52274e7f2cbade65c43cb95fe6c906"
   ]
  ],
  "order": [
   [
    "base-20261231T225151Z.tar.zst.part00"
+  ],
+  [
+   "delta-20261231T233819Z.tar.zst"
   ]
  ],
- "updated": "20261231T225151Z",
+ "updated": "20261231T233819Z",
  "base": "20261231T225151Z",
  "previous": [
   [
