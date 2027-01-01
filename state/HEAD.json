@@ -3,14 +3,21 @@
   [
    "base-20270101T224815Z.tar.zst.part00",
    "1af1b593c3b6552cd2addba6ae58a773999ad154bbf670d21a342919fad2b389"
+  ],
+  [
+   "delta-20270101T233341Z.tar.zst",
+   "3951a1bc51cb07176adcb0caedc2bc04677e569dee00fc5642f42353d1c63ba1"
   ]
  ],
  "order": [
   [
    "base-20270101T224815Z.tar.zst.part00"
+  ],
+  [
+   "delta-20270101T233341Z.tar.zst"
   ]
  ],
- "updated": "20270101T224815Z",
+ "updated": "20270101T233341Z",
  "base": "20270101T224815Z",
  "previous": [
   [
