@@ -31,6 +31,10 @@
   [
    "delta-20270101T215705Z.tar.zst",
    "04a3693cb80644741ce9b0891efbee37aa11b17685b782dd0396bafcd9b20aab"
+  ],
+  [
+   "delta-20270101T224808Z.tar.zst",
+   "b79cb5ab7c68b7a57418d3f7e1bb5cc13b739af60bc808c091fe38947be1569c"
   ]
  ],
  "order": [
@@ -57,9 +61,12 @@
   ],
   [
    "delta-20270101T215705Z.tar.zst"
+  ],
+  [
+   "delta-20270101T224808Z.tar.zst"
   ]
  ],
- "updated": "20270101T215705Z",
+ "updated": "20270101T224808Z",
  "base": "20270101T164857Z",
  "previous": [
   [
