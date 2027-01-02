@@ -27,6 +27,10 @@
   [
    "delta-20270102T034730Z.tar.zst",
    "baabd4e8112b0f7ae277ffe420a5a8dde270839fdaa1ef6d505658474e72618a"
+  ],
+  [
+   "delta-20270102T043726Z.tar.zst",
+   "6fc8143438de253d0bc3a58988f38e36fb45856491b96c1e4ff04fc09387fb2d"
   ]
  ],
  "order": [
@@ -50,9 +54,12 @@
   ],
   [
    "delta-20270102T034730Z.tar.zst"
+  ],
+  [
+   "delta-20270102T043726Z.tar.zst"
   ]
  ],
- "updated": "20270102T034730Z",
+ "updated": "20270102T043726Z",
  "base": "20270101T224815Z",
  "previous": [
   [
