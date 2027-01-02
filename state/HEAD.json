@@ -7,6 +7,10 @@
   [
    "delta-20270102T131241Z.tar.zst",
    "6092d7a7bb1082bcbaae3f87ae24b20bbc64f9fcc3b8035a0ff03486cd836bdf"
+  ],
+  [
+   "delta-20270102T140318Z.tar.zst",
+   "d3d75188ca36728cbf651b9ff8d1fe1785657fa535799255c1f625794d5cb2e2"
   ]
  ],
  "order": [
@@ -15,9 +19,12 @@
   ],
   [
    "delta-20270102T131241Z.tar.zst"
+  ],
+  [
+   "delta-20270102T140318Z.tar.zst"
   ]
  ],
- "updated": "20270102T131241Z",
+ "updated": "20270102T140318Z",
  "base": "20270102T123917Z",
  "previous": [
   [
