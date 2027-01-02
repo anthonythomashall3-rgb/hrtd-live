@@ -11,6 +11,10 @@
   [
    "delta-20270102T073106Z.tar.zst",
    "ae713130278b8f6493859387db1e3f0a9a5dceabaa369b6f5567e3cd708ad25b"
+  ],
+  [
+   "delta-20270102T082121Z.tar.zst",
+   "5f486d09c0894d9c19182df8e42f2ff8158525d740ca2aa280a84cc5e312685a"
   ]
  ],
  "order": [
@@ -22,9 +26,12 @@
   ],
   [
    "delta-20270102T073106Z.tar.zst"
+  ],
+  [
+   "delta-20270102T082121Z.tar.zst"
   ]
  ],
- "updated": "20270102T073106Z",
+ "updated": "20270102T082121Z",
  "base": "20270102T052746Z",
  "previous": [
   [
