@@ -23,6 +23,10 @@
   [
    "delta-20270102T100137Z.tar.zst",
    "ef34c085488f59975aafce9b16781ff274cd8d05f41174a20d35db96ab9f7892"
+  ],
+  [
+   "delta-20270102T105147Z.tar.zst",
+   "224d09d14024861200a5ea1770f92c3cbf8de981b794f42b73459f006a8b5643"
   ]
  ],
  "order": [
@@ -43,9 +47,12 @@
   ],
   [
    "delta-20270102T100137Z.tar.zst"
+  ],
+  [
+   "delta-20270102T105147Z.tar.zst"
   ]
  ],
- "updated": "20270102T100137Z",
+ "updated": "20270102T105147Z",
  "base": "20270102T052746Z",
  "previous": [
   [
